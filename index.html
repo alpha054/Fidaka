@@ -184,7 +184,7 @@ body:before {
       <p>ചെസ്റ്റ് നമ്പർ ഉപയോഗിച്ച് വിദ്യാർത്ഥിയെ കണ്ടെത്താം</p>
     </button>
 
-    <button class="card result" onclick="showResult()">
+    <button class="card result" onclick="openResult()">
       <div class="icon">🏆</div>
       <h2>റിസൾട്ട്</h2>
       <p>മത്സര ഫലങ്ങൾ അറിയാം</p>
@@ -221,9 +221,8 @@ function openChest() {
   window.location.href = CHEST_URL;
 }
 
-function showResult() {
-  document.getElementById("notice").classList.add("show");
-  document.getElementById("notice").scrollIntoView({behavior:"smooth", block:"center"});
+function openResult() {
+  window.location.href = "https://script.google.com/macros/s/AKfycbx73iQI0x2DLGj59MYKnaDuJ33-DdVNAOhY6rVSlcu1DlMICbTmJEc-Fpi7WM4Ll-gn/exec?mode=result";
 }
 
 function showAbout() {
