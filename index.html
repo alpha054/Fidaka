@@ -113,6 +113,7 @@ body:before {
 .card h2 { font-size:17px; font-weight:800; }
 .card p { font-size:11px; margin-top:5px; opacity:.9; }
 
+.program { background:linear-gradient(135deg,#007c9f,#00a8bd); }
 .certificate { background:linear-gradient(135deg,#087d6f,#11a98f); }
 .chest { background:linear-gradient(135deg,#1458a0,#2576d8); }
 .result { background:linear-gradient(135deg,#7338a6,#9b4dcc); }
@@ -172,6 +173,12 @@ body:before {
   </div>
 
   <section class="menu">
+    <button class="card program" onclick="openProgram()">
+      <div class="icon">🎭</div>
+      <h2>പരിപാടികൾ</h2>
+      <p>പരിപാടികൾ കാണാനും തിരഞ്ഞെടുക്കാനും</p>
+    </button>
+
     <button class="card chest" onclick="openChest()">
       <div class="icon">🔎</div>
       <h2>ചെസ്റ്റ് നമ്പർ</h2>
@@ -210,6 +217,7 @@ body:before {
 </div>
 
 <script>
+const PROGRAMS_URL = "https://script.google.com/macros/s/AKfycbx73iQI0x2DLGj59MYKnaDuJ33-DdVNAOhY6rVSlcu1DlMICbTmJEc-Fpi7WM4Ll-gn/exec?mode=programs";
 const CERTIFICATE_URL = "https://script.google.com/macros/s/AKfycbx73iQI0x2DLGj59MYKnaDuJ33-DdVNAOhY6rVSlcu1DlMICbTmJEc-Fpi7WM4Ll-gn/exec?mode=certificate";
 const CHEST_URL = "https://alpha054.github.io/chessNumber/";
 
@@ -219,6 +227,10 @@ function openChest() {
 
 function openResult() {
   window.location.href = "https://script.google.com/macros/s/AKfycbx73iQI0x2DLGj59MYKnaDuJ33-DdVNAOhY6rVSlcu1DlMICbTmJEc-Fpi7WM4Ll-gn/exec?mode=result";
+}
+
+function openProgram() {
+  window.location.href = PROGRAMS_URL;
 }
 
 function openCertificate() {
